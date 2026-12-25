@@ -19,4 +19,4 @@ Track all infrastructure compositions and their current status.
 
 | Track | Type | Directory | Status | Created |
 |-------|------|-----------|--------|---------|
-| (none yet) | — | — | — | — |
+| extra-data-disk-20261225-112952 | Terraform module | `./modules/extra-data-disk` | ⚙️ in-progress | 2026-12-25 |
