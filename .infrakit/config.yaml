@@ -1,0 +1,4 @@
+iac_tool: terraform
+iac_name: Terraform
+ai_assistant: generic
+resource_term: module
